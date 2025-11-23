@@ -1,0 +1,24 @@
+appId: com.akira.blackpearl
+productName: BlackPearl Admin
+directories:
+  output: dist
+  buildResources: resources
+files:
+  - app/**
+  - package.json
+win:
+  icon: resources/icon.ico
+  target:
+    - nsis
+    - portable
+mac:
+  icon: resources/icon.icns
+  target:
+    - dmg
+    - zip
+linux:
+  icon: resources/icon.png
+  target:
+    - AppImage
+    - deb
+publish: null
